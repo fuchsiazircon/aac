@@ -107,7 +107,9 @@ amm-info@iis.fraunhofer.de
 #define FDK_TOOLS_LIB_VL1 0
 #define FDK_TOOLS_LIB_VL2 0
 #define FDK_TOOLS_LIB_TITLE "FDK Tools"
-#ifdef __ANDROID__
+// TODO: when merging past upstream commit 7f7bbce,
+// revert the following line to using SUPPRESS_BUILD_DATE_INFO
+#if 1  // deterministic
 #define FDK_TOOLS_LIB_BUILD_DATE ""
 #define FDK_TOOLS_LIB_BUILD_TIME ""
 #else

@@ -115,7 +115,9 @@ amm-info@iis.fraunhofer.de
 #define SYS_LIB_VL1 0
 #define SYS_LIB_VL2 0
 #define SYS_LIB_TITLE "System Integration Library"
-#ifdef __ANDROID__
+// TODO: when merging past upstream commit 7f7bbce,
+// revert the following line to using SUPPRESS_BUILD_DATE_INFO
+#if 1  // deterministic
 #define SYS_LIB_BUILD_DATE ""
 #define SYS_LIB_BUILD_TIME ""
 #else

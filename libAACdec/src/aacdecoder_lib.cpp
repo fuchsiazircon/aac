@@ -122,6 +122,8 @@ amm-info@iis.fraunhofer.de
 #define AACDECODER_LIB_VL1 0
 #define AACDECODER_LIB_VL2 0
 #define AACDECODER_LIB_TITLE "AAC Decoder Lib"
+// TODO: when merging past upstream commit 7f7bbce,
+// revert the following line to using SUPPRESS_BUILD_DATE_INFO
 #if 1  // deterministic
 #define AACDECODER_LIB_BUILD_DATE ""
 #define AACDECODER_LIB_BUILD_TIME ""
