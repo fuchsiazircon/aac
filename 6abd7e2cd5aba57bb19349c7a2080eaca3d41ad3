@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1dd710a5_c19455dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 55804
+      },
+      "writtenOn": "2023-07-14T17:39:00Z",
+      "side": 1,
+      "message": "This brings me joy.",
+      "revId": "6abd7e2cd5aba57bb19349c7a2080eaca3d41ad3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
