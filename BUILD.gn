@@ -14,6 +14,13 @@ config("public_include_dirs") {
   ]
 }
 
+# Currently version.h is the only header which uses SUPPRESS_BUILD_DATE_INFO and
+# that header isn't in public_include_dirs, so we'll avoid setting
+# SUPPRESS_BUILD_DATE_INFO as a public_config at least for now.
+config("suppress_build_date_info") {
+  cflags_cc = [ "-DSUPPRESS_BUILD_DATE_INFO" ]
+}
+
 static_library("libFraunhoferAAC") {
   visibility = [
     ":*",
@@ -21,7 +28,8 @@ static_library("libFraunhoferAAC") {
     "//src/media/codec/codecs/sw/low_layer/aac:aac"
   ]
   public = [ "libAACdec/include/aacdecoder_lib.h" ]
-  public_configs = [ ":public_include_dirs" ]
+  public_configs = [ ":public_include_dirs", ]
+  configs += [ ":suppress_build_date_info", ]
   sources = [
     "libAACdec/src/FDK_delay.cpp",
     "libAACdec/src/aac_ram.cpp",
